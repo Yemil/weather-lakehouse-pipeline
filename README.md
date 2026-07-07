@@ -116,10 +116,10 @@ a hard quality gate. Runs on the free Databricks Free Edition — see
 |---|---|
 | ![Workflow DAG](docs/img/workflow_dag.png) | ![Workflow schedule](docs/img/workflow_schedule.png) |
 | *4-task Workflow run — all green* | *Daily 06:00 schedule with task dependencies* |
-| ![Unity Catalog tables](docs/img/catalog_tables.png) | ![Lineage](docs/img/lineage.png) |
-| *Bronze / Silver / Gold tables in Unity Catalog* | *Automatic lineage: notebooks → tables → job* |
-| ![Lineage graph](docs/img/lineage_graph.png) | ![Gold results](docs/img/gold_extremes.png) |
-| *End-to-end lineage graph* | *Gold table queried in the SQL editor* |
+| ![MERGE history](docs/img/merge_history.png) | ![Unity Catalog tables](docs/img/catalog_tables.png) |
+| *Delta MERGE audit trail on silver (`DESCRIBE HISTORY`)* | *Bronze / Silver / Gold tables in Unity Catalog* |
+| ![Lineage](docs/img/lineage.png) | ![Gold results](docs/img/gold_extremes.png) |
+| *Automatic lineage: notebooks → tables → job* | *Gold table queried in the SQL editor* |
 
 ```
 databricks/
