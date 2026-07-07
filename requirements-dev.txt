@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.0
+ruff>=0.4
+apache-airflow>=2.9  # optional: only needed to run the DAG locally
